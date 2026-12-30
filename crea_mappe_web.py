@@ -2,7 +2,7 @@
 # profondità che mancano e aggiorna l'elenco usato dalla pagina.
 #
 # Le foto NON vengono copiate qui: la pagina le carica direttamente dal sito WIP
-# (https://pibi1710.github.io/uploads/...), nella misura più grande pubblicata
+# (https://weekinphotography.it/uploads/...), nella misura più grande pubblicata
 # (al massimo 2048 px). L'elenco delle foto si legge dalla copia di deploy del
 # sito (~/Sites/week-in-photography), che è identica a quella online.
 # Le mappe (8 bit grigio, chiaro = vicino) stanno in Materiali/Maps_distorci/,
@@ -25,7 +25,7 @@ from PIL import Image, ImageOps
 # cartella di Distorci web: quella di questo file, oppure quella passata come argomento (per le prove)
 BASE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).parent
 SITO = Path.home() / 'Sites/week-in-photography'
-URL_SITO = 'https://pibi1710.github.io'
+URL_SITO = 'https://weekinphotography.it'
 MAPPE = BASE / 'Materiali' / 'Maps_distorci'
 ELENCO = BASE / 'Materiali' / 'elenco.json'
 MODELLO = 'depth-anything/Depth-Anything-V2-Large-hf'  # licenza CC BY-NC 4.0: solo uso non commerciale
